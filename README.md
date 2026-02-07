@@ -1,0 +1,1 @@
+# SeoraStore-new-2026
